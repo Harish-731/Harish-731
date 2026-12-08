@@ -1,4 +1,4 @@
-###                                                   Hey there.. I am Harish aka GHOST💀👻�
+###                                                   Hey there.. I am Harish aka GHOST💀👻� | MSc Data Science Graduate from The University of Edinburgh.
 
 <!--
 **Harish-731/Harish-731** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
